@@ -1,0 +1,8 @@
+{
+  "name": "Remix Portal Escolar Venancio Loss",
+  "description": "Plataforma institucional de gestión documental, comunicados, agenda y organización interna de la Unidad Educativa Venancio Loss (Pojo, Cochabamba, Bolivia).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

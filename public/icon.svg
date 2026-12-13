@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B2559" />
+  <path d="M104 96h304v172c0 92-64 156-152 184-88-28-152-92-152-184V96z" fill="#ffffff" stroke="#B91C1C" stroke-width="24" />
+  <path d="M256 96v344M104 228h304" stroke="#0B2559" stroke-width="14" opacity="0.25" />
+  <text x="256" y="210" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="84" fill="#0B2559">VL</text>
+  <rect x="136" y="344" width="240" height="44" rx="8" fill="#B91C1C" />
+  <text x="256" y="374" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="24" fill="#ffffff">POJO</text>
+</svg>
